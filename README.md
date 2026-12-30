@@ -17,7 +17,7 @@ Crie um repositório vazio em github.com e, dentro desta pasta:
     git remote add origin https://github.com/SEU-UTILIZADOR/3rno-digital.git
     git push -u origin main
 
-Em alternativa, use "uploading an existing file" no GitHub e arraste o conteúdo desta pasta (não o ZIP).
+Em alternativa, use "uploading an existing file" no GitHub e arraste, a partir de um computador, os ficheiros E as pastas demos, public e scripts (não o ZIP). Confirme no GitHub que existe scripts/build.js antes de publicar no Vercel.
 
 ## Publicar no Vercel
 1. Em vercel.com, escolha Add New > Project e importe o repositório.
